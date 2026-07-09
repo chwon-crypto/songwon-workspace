@@ -20,7 +20,7 @@ Claude Code와 Johnny Decimal 시스템을 결합한 **실전 PKM 워크스페�
 
 ### 1. Clone
 ```bash
-git clone https://github.com/Rhim80/do-better-workspace.git
+git clone https://github.com/chwon-crypto/do-better-workspace.git
 cd do-better-workspace
 ```
 
